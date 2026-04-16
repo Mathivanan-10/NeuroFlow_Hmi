@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NeuroFlow HMI — Deployment Guide
 
 Visual flow-based operator dashboard for industrial mobile robots built on Node-RED.  
@@ -144,3 +145,6 @@ Broker: `localhost:1883` (or the `mosquitto` container in Docker).
 | 1880 | Node-RED (editor + /ui dashboard) |
 | 1883 | MQTT (Mosquitto) |
 | 9001 | MQTT over WebSocket (Mosquitto) |
+=======
+# NeuroFlow_Hmi
+>>>>>>> e6219c54ba176c9f859bbeae24e6183804dc4513
